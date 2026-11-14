@@ -151,7 +151,9 @@ local listaSpam = {
     { t = "Sacar Faca",       m = "/ . Sacar Faça" },
     { t = "Sacar Glock",      m = "/ . sacar Glock" },
     { t = "Facada",           m = "/ . Facada" }
-}
+},
+    { t = "Puxar EQP", m = "/ . puxar eqp" },
+    { t = "Derrubar",   m = "/ . Derrubar" }
 
 for i, v in ipairs(listaSpam) do
     criarBotao(v.t, i, function() enviarChat(v.m) end)
