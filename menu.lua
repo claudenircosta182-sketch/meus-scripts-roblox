@@ -136,10 +136,10 @@ end)
 
 -- [[ SPAMS INDIVIDUAIS ]] --
 local listaSpam = {
-    { t = "Tiro na Cabeça 🩸", m = "/ . Tiro Na cabeça 🩸" },
+    { t = "Tiro na cabeça 🩸", m = "/ . Tiro Na cabeça 🩸" },
     { t = "Render 🩸",       m = "/ . Render 🩸" },
     { t = "Soco",            m = "/ . soco" },
-    { t = "Jab",             m = "/ . Jab" },
+    { t = "punch in the nose",             m = "// punch in the nose" },
     { t = "Chute",            m = "/ . Chute" },
     { t = "Kit Carro",        m = "/ . Kit Carro" },
     { t = "Kit Médico",       m = "/ . Kit médico" },
@@ -148,9 +148,8 @@ local listaSpam = {
     { t = "Tragar",           m = "/ . Tragar" },
     { t = "Tiro Cabeça / PD", m = "/ . Tiro na cabeça 🩸 / PD" },
     { t = "Finalizar",        m = "/ . finalizar" },
-    { t = "Sacar Faca",       m = "/ . Sacar Faça" },
-    { t = "Sacar Glock",      m = "/ . sacar Glock" },
-    { t = "Facada",           m = "/ . Facada" }
+    { t = "// {Me} Sacar Eqp",       m = "// {Me} Sacar Eqp" },
+    { t = "Stabbed (Facada)",           m = "/ . Stabbed (Facada)" }
 },
     { t = "Puxar EQP", m = "/ . puxar eqp" },
     { t = "Derrubar",   m = "/ . Derrubar" }
